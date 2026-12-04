@@ -1,0 +1,1 @@
+document.getElementById('openStrokeLab').addEventListener('click',function(){document.querySelector('#nationalNav [data-go="national"]').click();requestAnimationFrame(function(){document.getElementById('strokeLab').hidden=false;document.getElementById('strokeLab').scrollIntoView({behavior:'smooth',block:'start'});});});

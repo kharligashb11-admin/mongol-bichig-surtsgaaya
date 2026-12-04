@@ -1,0 +1,1 @@
+document.querySelectorAll('.accountJump').forEach(a=>a.addEventListener('click',e=>{if(document.body.classList.contains('study-authenticated')){e.preventDefault();go('progress')}}));
